@@ -1338,7 +1338,7 @@ async function buildHTML(inc,msgId){
   doc.querySelectorAll('.msg').forEach(x=>{x.textContent='';x.className='msg'});
   doc.querySelector('#ghKeyNote').textContent='';
   doc.querySelector('#scLock').removeAttribute('hidden');doc.querySelector('#scOpen').setAttribute('hidden','');doc.querySelector('#scMsg').textContent='';
-  doc.querySelector('#pmPop')?.setAttribute('hidden','');doc.body.classList.remove('pm-on');
+  doc.querySelector('#pmPop')?.setAttribute('hidden','');doc.querySelector('body')?.classList.remove('pm-on');
   ['#fbBtn','#fbPop','#siteFoot'].forEach(q=>doc.querySelector(q)?.setAttribute('hidden',''));const pv=doc.querySelector('#pvTxt');if(pv)pv.innerHTML='';const ft=doc.querySelector('#fbText');if(ft)ft.textContent='';
   return '<!doctype html>\n'+doc.outerHTML.replace('<head>','<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">');
 }
